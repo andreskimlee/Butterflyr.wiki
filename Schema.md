@@ -9,7 +9,7 @@ Database Schema
 | updated_at      | datetime  | not null                  |
 | session_token   | string    | not null, indexed, unique |
 
-indexed on email, unique: true
+indexed on email, unique: true <br>
 index on session_token, unique: true 
 
 ## friendslist
@@ -21,7 +21,7 @@ index on session_token, unique: true
 | created_at     | datetime  | not null              |
 | updated_at     | datetime  | not null              |
 
-index on user_id, unique: true 
+index on user_id, unique: true <br>
 index on other_users_id, unique: true   
 
 ## status
@@ -35,7 +35,7 @@ index on other_users_id, unique: true
 | created_at     | datetime  | not null                      |
 | updated_at     | datetime  | not null                      |
 
-index on user_likes unique:true 
+index on user_likes unique:true <br>
 index on comment_id
 
 ## comment
@@ -48,7 +48,7 @@ index on comment_id
 | created_at     | datetime  | not null                      |
 | updated_at     | datetime  | not null                      |
 
-index on commentowner_id unique: true 
+index on commentowner_id unique: true <br>
 index user_likes unqiue: true 
 
 
@@ -59,7 +59,7 @@ index user_likes unqiue: true
 | owner_id    | integer    | not_null foreign key |
 | status_id   | integer    | not null foreign key |
 
-index on owner_id unique: true
+index on owner_id unique: true <br>
 index on user_likes unique: true 
 
 ## messages
@@ -69,10 +69,10 @@ index on user_likes unique: true
 | user_id     | integer   | not_null primary key,        |
 | photo_id    | integer   | not_null primary key         |
 
-index on user_id unique: true
+index on user_id unique: true <br>
 index on photo_id unique: true 
 
-##likes 
+## likes 
 
 | column name | data type | details                |
 |-------------|-----------|------------------------|
@@ -81,6 +81,6 @@ index on photo_id unique: true
 | status_id   | integer   | not null foreign key   |
 | comment_id  | integer   | not null foreign key   |
 
-index on user_id unique true
-index on status_id unique true
+index on user_id unique true <br> 
+index on status_id unique true <br> 
 index on comment_id unique true 
