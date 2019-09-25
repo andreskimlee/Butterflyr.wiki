@@ -73,6 +73,7 @@ index on user_id unique: true
 index on photo_id unique: true 
 
 ##likes 
+
 | column name | data type | details                |
 |-------------|-----------|------------------------|
 | id          | integer   | not null primary key   |
