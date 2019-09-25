@@ -1,13 +1,13 @@
 Butterflyr (play-on name for social butterfly) is a website clone of the popular social media site Facebook. Users can create statuses, post comments, as well as interact with friends in various ways. 
 
-## 1. Hosting on Heroku (1 day)
+## 1. Hosting on Heroku (.5 day)
 
 ## 2. New account creation, login, and guest/demo login (2 days)
 Users can sign up, sign in, log out
 Users can use a demo login to try the site
 Users can't use certain features without logging in 
 
-## 3. Comment/Like (2 days)
+## 3. Comment/Like (1 days)
 Logged in users can create a status
 Logged in users can comment on a status
 
