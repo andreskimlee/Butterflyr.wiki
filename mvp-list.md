@@ -11,7 +11,6 @@ Users can't use certain features without logging in
 Logged in users can create a status
 Logged in users can comment on a status
 
-
 ## 4. Likes (2 days)
 Logged in users can 'like' comments
 logged in users can like statuses
@@ -27,8 +26,7 @@ users can see all their friends.
 
 ## 6.5 Bonus Features
    Users can message other users
-   Users can create a poll in their status and other users can interact with the poll.
-
+   Users can create a poll in their status and other users can interact with the poll
 
 ## 7. Production README (0.5 days)
 
