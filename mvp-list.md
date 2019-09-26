@@ -35,9 +35,9 @@ Butterflyr (play-on name for social butterfly) is a website clone of the popular
 * users can also comment on any comments within their newsfeed
 
 ## 6.5 Bonus Features
-   Bonus: Notifications (Tommy Pickles commented on your wall)
-   Bonus: Likes
-   Bonus: Comments on a comment
+   * Bonus: Notifications (Tommy Pickles commented on your wall)
+*    Bonus: Likes
+*    Bonus: Comments on a comment
 
 ## 7. Production README (0.5 days)
 
