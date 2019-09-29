@@ -26,13 +26,13 @@
 * DELETE /api/posts/:id - remove a post
 
 ## likes
-POST /api/comments/:comment_id/likes - like a comment
-DELETE /api/comments/:comment_id/likes - unlike a comment
-POST /api/posts/:post_id/likes - like a comment
-DELETE /api/posts/:post_id/likes - unlike a comment
+* POST /api/comments/:comment_id/likes - like a comment
+* DELETE /api/comments/:comment_id/likes - unlike a comment
+* POST /api/posts/:post_id/likes - like a comment
+* DELETE /api/posts/:post_id/likes - unlike a comment
 
 ## Friends
-POST /api/friends/:user_id/ - add friend
-DELETE /api/friends/:comment_id/ - delete friend
-GET /api/friends/ - get Friend list
-GET /api/friends/ - get releveant friends(filtered by data/params)
+* POST /api/friends/:user_id/ - add friend
+* DELETE /api/friends/:comment_id/ - delete friend
+* GET /api/friends/ - get Friend list
+* GET /api/friends/ - get releveant friends(filtered by data/params)
