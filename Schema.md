@@ -34,6 +34,7 @@ index on other_users_id, unique: true
 | id             | integer   | not null, primary key         |
 | author_id      | integer   | not null, foreign_key,        |
 | user_likes     | integer   | foreign_key, unique           |
+| body           | string    | not null                      |
 | post_id        | integer   | not null foreign_key          |
 | created_at     | datetime  | not null                      |
 | updated_at     | datetime  | not null                      |
@@ -50,6 +51,7 @@ index user_likes unqiue: true
 | author_id      | integer   | not null, foreign_key,        |
 | user_likes     | integer   | foreign_key, unique           |
 | comments_id    | integer   | not null foreign_key          |
+| body           | string    | not null                      |
 | created_at     | datetime  | not null                      |
 | updated_at     | datetime  | not null                      |
 
