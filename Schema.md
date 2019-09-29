@@ -4,6 +4,10 @@ Database Schema
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
 | email           | string    | not null, indexed, unique |
+| prof_photo_id   | string    |                           |
+| cover_photo_id  | string    |                           |
+| DOB             | integer   | not null,                 |
+| phone_number    | integer   | not null,                 |
 | password_digest | string    | not null                  |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
@@ -15,7 +19,7 @@ index on session_token, unique: true
 ## friendslist
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
-| friend_list_id | integer   | not null, primary key |
+| id             | integer   | not null, primary key |
 | user_id        | integer   | not null, foreign_key |
 | other_users_id | integer   | not null, foreign_key |
 | created_at     | datetime  | not null              |
@@ -27,10 +31,10 @@ index on other_users_id, unique: true
 ## comment
 | column name    | data type | details                       |
 |----------------|-----------|-------------------------------|
-| comment_id     | integer   | not null, primary key         |
-| commentowner_id| integer   | not null, foreign_key,        |
+| id             | integer   | not null, primary key         |
+| author_id      | integer   | not null, foreign_key,        |
 | user_likes     | integer   | foreign_key, unique           |
-|reply_comment_id| integer   | foreign_key                   |
+| post_id        | integer   | not null foreign_key          |
 | created_at     | datetime  | not null                      |
 | updated_at     | datetime  | not null                      |
 
@@ -38,15 +42,17 @@ index on commentowner_id unique: true <br>
 index user_likes unqiue: true 
 
 
-## photos
-| column name | data type  | details              |
-|-------------|------------|----------------------|
-| photo_id    | integer    | not_null primary key |
-| owner_id    | integer    | not_null foreign key |
-| status_id   | integer    | not null foreign key |
 
-index on owner_id unique: true <br>
-index on user_likes unique: true 
+## Post/status
+| column name    | data type | details                       |
+|----------------|-----------|-------------------------------|
+| id             | integer   | not null, primary key         |
+| author_id      | integer   | not null, foreign_key,        |
+| user_likes     | integer   | foreign_key, unique           |
+| comments_id    | integer   | not null foreign_key          |
+| created_at     | datetime  | not null                      |
+| updated_at     | datetime  | not null                      |
+
 
 ## likes 
 
@@ -54,8 +60,8 @@ index on user_likes unique: true
 |-------------|-----------|------------------------|
 | id          | integer   | not null primary key   |
 | user_id     | integer   | not null foreign key,  |
-| status_id   | integer   | not null foreign key   |
-| comment_id  | integer   | not null foreign key   |
+| posts_id    | integer   |  foreign key           |
+| comment_id  | integer   |  foreign key           |
 
 index on user_id unique true <br> 
 index on status_id unique true <br> 
