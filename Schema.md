@@ -6,6 +6,7 @@ Database Schema
 | email           | string    | not null, indexed, unique |
 | prof_photo_id   | string    |                           |
 | cover_photo_id  | string    |                           |
+| Gender          | string    | not null,                 |
 | DOB             | integer   | not null,                 |
 | phone_number    | integer   | not null,                 |
 | password_digest | string    | not null                  |
@@ -33,7 +34,6 @@ index on other_users_id, unique: true
 |----------------|-----------|-------------------------------|
 | id             | integer   | not null, primary key         |
 | author_id      | integer   | not null, foreign_key,        |
-| user_likes     | integer   | foreign_key, unique           |
 | body           | string    | not null                      |
 | post_id        | integer   | not null foreign_key          |
 | created_at     | datetime  | not null                      |
@@ -49,7 +49,6 @@ index user_likes unqiue: true
 |----------------|-----------|-------------------------------|
 | id             | integer   | not null, primary key         |
 | author_id      | integer   | not null, foreign_key,        |
-| user_likes     | integer   | foreign_key, unique           |
 | comments_id    | integer   | not null foreign_key          |
 | body           | string    | not null                      |
 | created_at     | datetime  | not null                      |
@@ -64,6 +63,7 @@ index user_likes unqiue: true
 | user_id     | integer   | not null foreign key,  |
 | posts_id    | integer   |  foreign key           |
 | comment_id  | integer   |  foreign key           |
+|likeable_type| string    | not null               |
 
 index on user_id unique true <br> 
 index on status_id unique true <br> 
