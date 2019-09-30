@@ -61,8 +61,6 @@ index user_likes unqiue: true
 |-------------|-----------|------------------------|
 | id          | integer   | not null primary key   |
 | user_id     | integer   | not null foreign key,  |
-| posts_id    | integer   |  foreign key           |
-| comment_id  | integer   |  foreign key           |
 |likeable_type| string    | not null               |
 
 index on user_id unique true <br> 
