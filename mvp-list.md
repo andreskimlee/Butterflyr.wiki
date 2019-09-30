@@ -20,12 +20,12 @@ Butterflyr (play-on name for social butterfly) is a website clone of the popular
 * users can have many friends and see them through their profile page
 * users can click on friends to see their profile pages
 
-## 5. Posts (2 days) 
+## 5. Posts (3 days) 
 * users can comment on their friends wall
 * other users can comment on your wall
 * users can add/delete their own comments.
 * users can edit their comment.
-* user cans create a post(status) on their wall or newsfeed.
+* user cans create a post(status) on their wall or newsfeed. 
 
 ## 6. News Feed (2 days)
 * users in their home page have a newsfeed
