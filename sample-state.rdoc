@@ -1,21 +1,5 @@
   {
     entities: {
-      friendList: {
-        1: {
-          id:1
-          owner_id: 1,
-          list_friends: [1, 4, 9]
-        },
-       2: {
-          id:2
-          owner_id: 2,
-          list_friends: [1, 4, 2]
-        },
-        3: {
-          id:3
-          owner_id: 3,
-          list_friends: [1, 4, 5]
-        },
       users: {
         11: {
           id: 11,
@@ -28,6 +12,8 @@
           phone_number: 12345512312
           profile_photo_url: "Google.com/cats"
           cover_photo_url: "abc.com" 
+          Gender : "M"
+          School : "Harvard University" 
         },
         11: {
           id: 11,
@@ -40,6 +26,8 @@
           phone_number: 12345512312
           profile_photo_url: "Google.com/dogs"
           cover_photo_url: "xyz.com" 
+          gender: "F" 
+          School : "App Academy" 
         }
       },
       Comments: {
@@ -47,14 +35,14 @@
           id: 10
           authorId: 11,
           postId: 1,
-          liked_by_user_id : [1, 2,3,5]
+          LikeIds : [1, 2,3,5]
           body: "hello my name is patrick star" 
         },
         11: {
           id: 11
           authorId: 21,
           postId: 5,
-          liked_by_user_id : [1, 2,3,5]
+          LikeIds : [1, 2,3,5]
           body: "hello my name is patrick star" 
         },
         12: {
@@ -69,16 +57,18 @@
       1 : {
          id: 1 
          authorId: 12
-         hasComments: [1,4,3]
-         hasLikes: [5,1,2]
+         CommentIds: [1,4,3]
+         LikeIds: [5,1,2]
          body: "hello my name is patrick star" 
+         img_url: abc.com
          }
       2 : {
          id: 2 
          authorId: 121
-         hasComments: [1,44,3]
-         hasLikes: [5,15,2]
+         CommentIds: [1,44,3]
+         LikeIds: [5,15,2]
          body: "hello my name is spongebob" 
+         img_url: abc.com
          }
     },
     ui: {
