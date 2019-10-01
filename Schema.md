@@ -7,7 +7,8 @@ Database Schema
 | prof_photo_id   | string    |                           |
 | cover_photo_id  | string    |                           |
 | Gender          | string    | not null,                 |
-| Name            | string    | not null,                 | 
+| firstName       | string    | not null,                 | 
+| lastName        | string    | not null,                 | 
 | DOB             | integer   | not null,                 |
 | phone_number    | integer   | not null,                 |
 | password_digest | string    | not null                  |
