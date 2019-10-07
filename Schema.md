@@ -51,7 +51,7 @@ index user_likes unqiue: true
 |----------------|-----------|-------------------------------|
 | id             | integer   | not null, primary key         |
 | author_id      | integer   | not null, foreign_key,        |
-| comments_id    | integer   | not null foreign_key          |
+| comments_id    | integer   |          foreign_key          |
 | body           | string    | not null                      |
 | created_at     | datetime  | not null                      |
 | updated_at     | datetime  | not null                      |
